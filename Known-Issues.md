@@ -1,4 +1,4 @@
-Below is a list of known issues related to the Mobile UI Library. These issues are actively being tracked and worked on. Please refrain from generating an issue on this repo for issues already identified.
+Below is a list of known issues related to the Mobile UI Library AzureCommunicationUI_1.0.0-beta.2 release. These issues are actively being tracked and worked on. Please refrain from generating an issue on this repo for issues already identified.
 
 * Call screen UI flashes to video off briefly when joining a call with video on
 * SDK crashes if invalid Teams meeting link is entered
