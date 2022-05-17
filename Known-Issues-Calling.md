@@ -1,4 +1,4 @@
-Below is a list of known issues related to the Mobile UI Library 1.0.0-beta.2 release. These issues are actively being tracked and worked on. Please refrain from generating an issue on this repo for issues already identified.
+Below is a list of known issues related to the Mobile UI Calling Library 1.0.0-beta.1 release. These issues are actively being tracked and worked on. Please refrain from generating an issue on this repo for issues already identified.
 
 * Call loses microphone input after an interruption during the call
 * The remote participant's video views are stuck in a call, when there is new participant joining with video on
