@@ -18,3 +18,4 @@ Below is a list of known issues related to the Mobile UI Calling Library 1.0.0-b
 * Incorrect local muting status when user is muted in a Teams meeting
 * Call is failing to connect randomly
 * Call would block the thread if the network is poor, when joining the call
+* User will remain in group call when App crash/force quit if in on-hold state
