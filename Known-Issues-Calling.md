@@ -19,3 +19,4 @@ Below is a list of known issues related to the Mobile UI Calling Library 1.0.0-b
 * Call is failing to connect randomly
 * Call would block the thread if the network is poor, when joining the call
 * User will remain in group call when App crash/force quit if in on-hold state
+* The camera will be disabled and show white when using split-screen on the iPad.
