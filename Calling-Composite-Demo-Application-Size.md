@@ -24,6 +24,8 @@ The output folder for your exported app also contains the app size report, `App 
 | Sample App + Fluent UI | 7.8 Mb | 2.3 Mb | 
 | Sample App + Calling SDK + Fluent UI + Mobile UI Calling| 52.8 Mb | 17.0 MB |
 
+Based on the above size breakdown, we can see that the main contributor to the overall app size is the Calling SDK.
+
 
 
 
