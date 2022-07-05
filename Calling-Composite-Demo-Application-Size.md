@@ -15,6 +15,13 @@ While App Store Connect provides the most accurate measurements of your app’s 
 
 The output folder for your exported app also contains the app size report, `App Thinning Size Report.txt`. This report lists the compressed and uncompressed sizes for each of your app’s IPA files. The uncompressed size is equivalent to the size of the installed app on the device, and the compressed size is the download size of your app.
 
+| Dependencies  | APK Size  | Download Size |
+| --------- | ------------------- | --------- |
+| Sample App |  4.5 Mb  | 1.5 Mb  |
+| Sample App + Calling SDK | 46.3 Mb | 15.6 Mb | 
+| Sample App + Fluent UI | 7.8 Mb | 2.3 Mb | 
+| Sample App + Calling SDK + Fluent UI + Mobile UI Calling| 52.8 Mb | 17.0 MB |
+
 
 
 
