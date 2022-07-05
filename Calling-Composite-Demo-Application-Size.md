@@ -17,7 +17,7 @@ The output folder for your exported app also contains the app size report, `App 
 
 **App and dependency size analysis**
 
-| Dependencies  | APK Size  | Download Size |
+| Dependencies  | On Device Size  | Compressed Download Size |
 | --------- | ------------------- | --------- |
 | Sample App |  4.5 Mb  | 1.5 Mb  |
 | Sample App + Calling SDK | 46.3 Mb | 15.6 Mb | 
