@@ -2,3 +2,4 @@ Below is a list of known issues related to this sample. These issues are activel
 
 
 [Calling Known Issues](https://github.com/Azure/communication-ui-library-ios/wiki/Known-Issues-Calling)
+[Chat Known Issues](https://github.com/Azure/communication-ui-library-ios/wiki/Known-Issues-Chat)
